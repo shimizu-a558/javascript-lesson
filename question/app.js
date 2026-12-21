@@ -6,7 +6,7 @@ console.log(title[0]);
 
 let nickname = 'みずあや';
 let age = '23'
-console.log('私のニックネームは' + name + 'です。年齢は' + age + '歳です。');
+console.log('私のニックネームは' + nickname + 'です。年齢は' + age + '歳です。');
 
 //Q2配列
 console.log(title[1]);
