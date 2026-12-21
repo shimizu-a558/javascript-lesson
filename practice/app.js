@@ -136,6 +136,9 @@ let name1 = 'John';
 let name2 = 'Bob';
 let name3 = 'Michael';
 let name4 = 'Emma';
+
+//↓
+
 let names = ['John', 'Bob', 'Michael', 'Emma'];
 console.log(names);
 
