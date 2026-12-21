@@ -1,0 +1,125 @@
+関数の定義
+書き方が2パターンあります。
+
+function define1() { // define1という名前の関数
+  return 'This is console in showConsole function!';
+}
+
+const define2 = function() { // 名前のない関数（無名関数）を変数define2に代入
+  return 'This is console in showConsole function!';
+}
+
+//Math
+let round = Math.round(2.86); // 四捨五入
+console.log('round => ', round);
+
+let ceil = Math.ceil(4.05);   // 切り上げ
+console.log('ceil => ', ceil);
+
+let floor = Math.floor(4.98); // 切り下げ
+console.log('floor => ', floor);
+
+let random = Math.random(); // 0~1までの乱数の生成
+console.log('random => ', random);
+
+//スコープ
+値は関数の中で代入したいけど、その関数の外で使いたいとき
+let userAge = 0;  // 変数の定義を関数の外で行う
+myFunc();
+
+function myFunc() {
+  userAge = 27;  // ここは再代入するように変更
+  console.log(userAge); // => 27がConsoleに表示される
+}
+
+console.log(userAge); // => 27がConsoleに表示される
+
+//if文＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+
+基本文
+if (false) {
+  console.log('trueです！');
+}
+console.log('処理が終わりました');
+
+比較演算子
+let tall = 185;
+if (tall >= 180) {
+  console.log('高身長です');
+}
+
+
+else if文
+let signal = 'red';
+if (signal === 'red') {
+  console.log('赤信号です。止まりましょう');
+} else if (signal === 'blue') {
+  console.log('青信号です。進みましょう');
+} else if (signal === 'yellow') {
+  console.log('黄色信号です。空気を読みましょう');
+}else {
+  console.log('子供です');
+}
+
+elesはFの場合
+
+論理演算子＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+条件Aまたは条件Bのどちらかがtrueだった場合
+let loto = 8;
+
+if (loto === 7 || loto === 8) {
+  console.log('当たり');
+} else {
+  console.log('ハズレ');
+}
+
+｜｜　＝　または
+どっちかがあってた場合、T。どっちも一致していないとF
+かつ　は　＆＆
+
+
+三項演算子＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+条件式 ? trueの時の処理 : falseの時の処理
+errMsg === '' ? console.log('ない！') : console.log('ある！');
+↓
+let errMsg = '';
+
+// if 文を使った書き方
+if (errMsg === '') {
+    console.log('ない！');
+} else {
+    console.log('ある！');
+}
+
+let number = 1;
+
+let text = number % 2 === 0 ? '偶数です' : '奇数です';
+console.log(text);
+
+＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+Truthy (真値) と Falsy (偽値)
+if (1) {
+    console.log('hoge');
+}
+
+if (0) {
+    console.log('piyo');
+}
+
+if文の結果に関係ないとこに0を入れるとF扱いになる。（nullなど。）
+
+for文＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+for (初期値; 繰り返しの条件式; 処理の後にされる式) {
+  // ここに繰り返す処理を書きます。
+}
+
+for (let i = 0; i < 10; i++) {
+  console.log(i + '回目のコンソール');
+}
+
+
+
+
+
+
+
