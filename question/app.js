@@ -142,7 +142,7 @@ console.log(title[8]);
 function remainder(x,y) {
     return x % y
 }
-console.log('5を3で割った余りは'+remainder(5,3)+'だにょ。');
+console.log('5を3で割った余りは'+remainder(5,3)+'です。');
 
 
 
