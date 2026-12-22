@@ -7,13 +7,20 @@ console.log(title[0]);
 let nickname = 'みずあや';
 let age = '23'
 console.log('私のニックネームは' + nickname + 'です。年齢は' + age + '歳です。');
+//=は代入します。という
 
 //Q2配列
 console.log(title[1]);
 
 let languages = ['JavaScript','PHP', 'Ruby', 'Python', 'Go'];
-console.log('私の好きな言語は'+languages[0]+'です。次は'+languages[3]+'を勉強してみたいです。');
+let templateText = '私の好きな言語は'+languages[0]+'です。次は'+languages[3]+'を勉強してみたいです。';
+console.log(templateText);
 
+/*
+let languages = ['JavaScript','PHP', 'Ruby', 'Python', 'Go'];
+console.log('私の好きな言語は'+languages[0]+'です。次は'+languages[3]+'を勉強してみたいです。');
+コンソール
+*/
 //Q3オブジェクト
 console.log(title[2]);
 
@@ -64,7 +71,7 @@ let agenum=
     playerList[2].age
 )
 
-console.log(agenum/3)
+console.log(agenum/3);
 
 //Q6関数
 //無名関数（ラムダ式）とは、名前を付けずにその場で定義して使える関数のこと
@@ -76,18 +83,25 @@ function sayHello() {
 
 sayHello();
 
-let sayWorld = 'World'
-console.log(sayWorld)
+const sayWorld = function() { // 名前のない関数（無名関数）を変数define2に代入
+  console.log('World');
+}
+sayWorld();
+//constの方がスタンダード
+
+
 
 //Q7 メソッド
 console.log(title[6]);
 
-user.birthday = '2000-09-27',
-user.hi = sayHello();
+user.birthday = '2000-09-27';
 
-console.log (user.hi)
+user.Hello = function() {
+  return 'Hello!';
+}
 
-//sayHello() {console.log('Hello!');}
+console.log(user.Hello());
+
 
 
 //Q8 引数
@@ -170,3 +184,98 @@ function foo() {
 }
 let x = foo();
 console.log(x);
+
+
+
+//応用編
+let exs = ['-ex1-','-ex2-','-ex3-','-ex4-','-ex5-']
+
+
+//Q1標準組み込みオブジェクト
+console.log(exs[0]);
+
+let random = Math.floor(Math.random()*10);
+console.log('random => ', random);
+
+/*
+floor	床	切り捨て（小さい方へ）	3	-4
+ceil	天井	切り上げ（大きい方へ）	4	-3
+round	丸める	四捨五入（最も近い整数へ）	4	-4（言語による）
+
+let random = Math.random()*10;
+console.log('random => ', random);
+*/
+
+//Q2コールバック関数
+//その1
+function sayHello() {
+  console.log('Hello World!');
+}
+setTimeout(sayHello, 3000);
+
+
+console.log(exs[1]+'その2');
+//その2
+
+function printName(firstName, formatter) {
+  console.log(formatter(firstName));
+}
+
+const addIntro = (name) => '私の名前は' + name + 'です。';
+printName('清水', addIntro);
+
+
+//Q3
+console.log(exs[2]);
+
+let num = 8;
+
+if (num > 0) {
+  console.log('num is greater than 0');
+} else if (num < 0) {
+  console.log('num is less than 0');
+} else {
+  console.log('num is 0');
+}
+
+
+//Q4
+console.log(exs[3]);
+
+let numbers = [];
+for (let i = 0; i <= 99; i++) {
+  console.log(i);
+}
+
+//Q5
+console.log(exs[4]);
+
+let mixed = [4, '2', 5, '8', '9', 0, 1,'うさぎ']
+for (let i = 0; i <= 7; i++) {
+let number = typeof mixed[i] === 'number' ? (mixed[i] % 2 === 0 ? 'even' : 'odd') : 'not number';
+console.log(number,i);
+}
+
+
+
+
+/*
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+for (let i = 0; i <= 6; i++) {
+  if ( i / 2 ) {
+    console.log('even');
+     }else if (false) {
+     console.log('odd');
+       } else {
+       console.log('not number');
+}
+}
+*/
+
+/*Number であり偶数の時は even
+Number であり奇数の時は odd
+Number 以外の時は not number */
+
+
+
+console.log(exs[1]+'その1');

@@ -8,6 +8,7 @@ function define1() { // define1という名前の関数
 const define2 = function() { // 名前のない関数（無名関数）を変数define2に代入
   return 'This is console in showConsole function!';
 }
+________________________________________________________________________________
 
 //Math
 let round = Math.round(2.86); // 四捨五入
@@ -120,6 +121,27 @@ for (let i = 0; i < 10; i++) {
 
 
 
+単語
+
+console.log
+指定した文字列や変数の値をコンソール（文字による入出力画面）に出力する
+
+コンソールとは
+システムを操作・管理するための装置や画面のこと
+
+無名関数（ラムダ式）とは、名前を付けずにその場で定義して使える関数のこと
 
 
 
+
+let template = 'テンプレートリテラル'; // ※ これは文字列
+let templateText = `これが${template}です。
+${template}は改行もできます。`; // これはテンプレートリテラル
+console.log(templateText);
+
+
+
+let languages = ['JavaScript','PHP', 'Ruby', 'Python', 'Go'];
+let templateText　='私の好きな言語は'+languages[0]+'です。次は'+languages[3]+'を勉強してみたいです。'
+console.log(templateText);
+//コンソール
