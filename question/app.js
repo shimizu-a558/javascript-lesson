@@ -13,7 +13,8 @@ console.log('私のニックネームは' + nickname + 'です。年齢は' + ag
 console.log(title[1]);
 
 let languages = ['JavaScript','PHP', 'Ruby', 'Python', 'Go'];
-let templateText = '私の好きな言語は'+languages[0]+'です。次は'+languages[3]+'を勉強してみたいです。';
+let templateText = `私の好きな言語は${languages[1]}です。次は${languages[3]}を勉強してみたいです。`;
+//テンプレートリテラルはバッククォートを使用
 console.log(templateText);
 
 /*
