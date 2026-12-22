@@ -212,7 +212,7 @@ function sayHello() {
   console.log('Hello World!');
 }
 setTimeout(sayHello, 3000);
-
+//1000mm秒千単位
 
 console.log(exs[1]+'その2');
 //その2
@@ -244,8 +244,10 @@ console.log(exs[3]);
 
 let numbers = [];
 for (let i = 0; i <= 99; i++) {
-  console.log(i);
+  //小なりは９９以下 
+   numbers.push(i);
 }
+console.log(numbers); 
 
 //Q5
 console.log(exs[4]);
@@ -255,8 +257,8 @@ for (let i = 0; i <= 7; i++) {
 let number = typeof mixed[i] === 'number' ? (mixed[i] % 2 === 0 ? 'even' : 'odd') : 'not number';
 console.log(number,i);
 }
-
-
+//typeofは変数の型を調べたい場合に使用
+//numbers.push(i) は、「numbers という配列（データの箱）の一番後ろに、変数 i の値を追加する」 という処理
 
 
 /*
