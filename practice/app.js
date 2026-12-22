@@ -136,6 +136,9 @@ let name1 = 'John';
 let name2 = 'Bob';
 let name3 = 'Michael';
 let name4 = 'Emma';
+
+//↓
+
 let names = ['John', 'Bob', 'Michael', 'Emma'];
 console.log(names);
 
@@ -320,21 +323,30 @@ function devide(x, y) {
 }
 
 //コールバック
+//無名関数version
+
 function doFunc(callback) {
   console.log('doFuncが呼び出されました');
   callback();
 }
 
-// 以下を追記
 doFunc(function() {
   console.log('コールバック関数が呼び出されました');
 });
+
+// 名前付き関数
+function doFunc(callback) {
+  console.log('doFuncが呼び出されました');
+  callback();
+}
 
 function output() {
   console.log('コールバック関数が呼び出されました');
 }
 
-doFunc(output)  // 名前付きの関数を渡す時は、()を付けずに渡す
+doFunc(output)  
+
+
 
 //オブジェクトに関数を持たせる
 let ALEN = {
